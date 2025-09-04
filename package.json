@@ -14,7 +14,6 @@
     "lint:fix": "pnpm --filter '*' lint:fix",
     "lint:types": "pnpm --filter '*' lint:types",
     "prepare": "pnpm build",
-    "postinstall": "lefthook install",
     "release": "release-it",
     "start": "concurrently 'npm:start:*' --restart-after 5000 --prefix-colors cyan,white,yellow",
     "start:addon": "pnpm --filter ember-phone-input start",
@@ -27,7 +26,6 @@
     "@release-it-plugins/workspaces": "4.2.0",
     "@release-it/conventional-changelog": "^8.0.1",
     "concurrently": "8.2.2",
-    "lefthook": "^1.6.1",
     "prettier": "3.2.4",
     "release-it": "16.3.0"
   },
